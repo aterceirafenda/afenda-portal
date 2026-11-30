@@ -1,0 +1,12 @@
+{
+  "name": "A Fenda — Meu Espaço",
+  "short_name": "Meu Espaço",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100E15",
+  "theme_color": "#100E15",
+  "icons": [
+    { "src": "icons/Portal.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
